@@ -1,0 +1,6 @@
+{
+  "name": "KartBay",
+  "description": "Shop verified electronics, tailored clothing, everyday footwear, and modern home essentials with transparent pricing, fast delivery checks, and seamless checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
